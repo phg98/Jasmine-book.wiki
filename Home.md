@@ -1,3 +1,5 @@
 Welcome to the Jasmine-book wiki!
 
 * #2 2.5 hours
+* #3 2시간 보다가 포기
+* #4 2시간 (누적 6.5시간) : jasmine 2.0에서 책과 많이 달라져서 해매었음. [여기참조](https://jasmine.github.io/tutorials/upgrading_to_2)
